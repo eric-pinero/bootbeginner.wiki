@@ -52,12 +52,12 @@
     categories: {
       10: {
         id: 10,
-        type: "Boot"
+        category_name: "Boot"
         projectIds: [1, 3, 13],
       },
       11: {
         id: 11,
-        type: "Edible"
+        category_name: "Edible"
         projectIds: [3, 13],
       },
     },
