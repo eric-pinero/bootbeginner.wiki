@@ -57,7 +57,21 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `project_id` references `projects`
-+ index on `[:project_id, :categories], unique: true`
++ index on `:project_id`
+
+## `projectcategories`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `category_id`     | integer   | not null, indexed, foreign key |  
+| `project_id`      | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `project_id` references `projects`
++ index on `:project_id`
++ index on `:category_id`
+//This is a joins table
 
 ## `rewards`
 | column name       | data type | details                        |
