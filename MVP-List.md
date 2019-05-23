@@ -18,14 +18,14 @@ Bootbeginner, a Kickstarter clone, is a crowdfunding application that allows use
   + Logged in users can back projects
   + Backers rewards are determined by the amount they use to back a project
 
-### 5. Search (06/02/2019, 1 day)
-  + Users can search for projects by name and/or category
-
-### 6. Categories / Discover (04/12/2019, 2 day)
+### 5. Categories / Discover (06/03/2019, 2 day)
   + Projects can have belong to a category or categories based on the nature of the project
   + The Discover feature allows for users to search and sort projects based on category and location
 
-### 7. Production README (04/13/2019, 0.5 days)
+### 6. Search (06/04/2019, 1 day)
+  + Users can search for projects by name and/or category
+
+### 7. Production README (06/05/2019, 0.5 days)
 
 ### 8. Likes
       + Logged in users can like projects
