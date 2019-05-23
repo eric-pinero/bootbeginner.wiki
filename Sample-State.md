@@ -10,6 +10,7 @@
         remaining_days: 30,
         creatorId: 2,
         backerIds: [2],
+        num_likes: 1
       },
       13: {
         id: 13,
@@ -18,7 +19,8 @@
         faqs: ["What flavors do they come in?", "Is it safe to eat boots after wearing them?"],
         remaining_days: 0
         creatorId: 15,
-        backerIds: [].
+        backerIds: [],
+        num_likes: 0,
       },
       3: {
         id: 3,
@@ -28,6 +30,7 @@
         remaining_days: 0
         creatorId: 2,
         backerIds: [15],
+        num_likes: 3,
       }
     },
     users: {
