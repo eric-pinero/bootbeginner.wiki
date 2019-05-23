@@ -21,10 +21,10 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
-| `creator_id`         | integer   | not null, indexed, foreign key |
+| `category_ids`       | integer   | not null, indexed, foreign key |
 | `description`        | varchar   | not null                       |
 | `faqs`               | varchar   | not null                       |
-| `remaining_days`     | integer   | not null                       |
+| `length` .           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -36,7 +36,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `project_id`      | integer   | not null, indexed, foreign key |  
+| `project_id`      | integer   | not null, indexed, foreign key | 
+| `pledged_amou     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -64,13 +65,12 @@
 | `id`              | integer   | not null, primary key          |
 | `project_id`      | integer   | not null, indexed, foreign key |  
 | `minimum_value`   | integer   | not null                       |             
-| `desription       | string    | not null                       |             
-| `backer_id `      | integer   | not null, indexed, foreign key |             
+| `desription       | string    | not null                       |                       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `project_id` references `projects`
-+ `backer_id` references `users`
+
 + index on `[:project_id, :project], unique: true`
 
 //bonus
