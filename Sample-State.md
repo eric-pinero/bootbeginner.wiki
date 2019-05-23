@@ -86,20 +86,6 @@
       },
     }
 
-    likes: {
-        1: {
-            id: 1,
-            project_id: 1,
-            user_id: 1,
-        }
-
-        2: {
-            id: 2,
-            project_id: 3,
-            user_id: 15,
-        }
-    }
-
   },
   ui: {
     loading: true/false
