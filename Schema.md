@@ -24,7 +24,9 @@
 | `category_ids`       | integer   | not null, indexed, foreign key |
 | `description`        | varchar   | not null                       |
 | `faqs`               | varchar   | not null                       |
-| `length` .           | integer   | not null                       |
+| `length`             | integer   | not null                       |
+| `amount_received`    | integer   | not null                       |
+| `goal`               | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
