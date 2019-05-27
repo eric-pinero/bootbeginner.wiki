@@ -10,7 +10,8 @@
         remaining_days: 30,
         creatorId: 2,
         backerIds: [2],
-        num_likes: 1
+        num_likes: 1,
+        rewardIds: [10],
       },
       13: {
         id: 13,
@@ -21,6 +22,7 @@
         creatorId: 15,
         backerIds: [],
         num_likes: 0,
+        rewardIds: [1],
       },
       3: {
         id: 3,
@@ -31,6 +33,7 @@
         creatorId: 2,
         backerIds: [15],
         num_likes: 3,
+        rewardIds: [22],
       }
     },
     users: {
