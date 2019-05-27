@@ -17,8 +17,9 @@
 + `GET /api/projects` - returns relevant projects(owned or backed) (filtered by `data`/`params`)
 + `GET /api/projects/:id` - returns a project
 + `POST /api/projects` - creates a project
-+ `PATCH /api/projects/:id` - edit a project, add to its backed amount
++ `PATCH /api/projects/:id` - edit a project
 + `DELETE /api/projects/:id` - remove a project
++ `PATCH /api/projects/:id/backed_amount` - change backed amount 
 
 ## `categories`
 + `GET /api/categories` - returns relevant categories (filtered by `data` / `params`)
