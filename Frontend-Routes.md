@@ -24,6 +24,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/projects/:projectId`
   + `ProjectShow`
     + `ProjectVideo`
+    + `ProjectStats`
+    + `ProjectCampaign
+       + `CampaignRewards`
+       + `CampaignDescription`
+    + `ProjectFAQs`
 + `/projects/:projectId/edit`
   + `ProjectForm`
 + `/categories/:categoryId`
