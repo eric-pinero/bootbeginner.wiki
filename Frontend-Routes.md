@@ -25,7 +25,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ProjectShow`
     + `ProjectVideo`
     + `ProjectStats`
-    + `ProjectCampaign
+    + `ProjectCampaign`
        + `CampaignRewards`
        + `CampaignDescription`
     + `ProjectFAQs`
