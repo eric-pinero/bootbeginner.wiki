@@ -23,6 +23,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ProjectForm`
 + `/projects/:projectId`
   + `ProjectShow`
+    + `ProjectVideo`
 + `/projects/:projectId/edit`
   + `ProjectForm`
 + `/categories/:categoryId`
