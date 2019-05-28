@@ -53,7 +53,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `category_name`   | string    | not null                       |  
+| `name`            | string    | not null                       |  
 | `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -81,7 +81,7 @@
 | `id`              | integer   | not null, primary key          |
 | `project_id`      | integer   | not null, indexed, foreign key |  
 | `minimum_value`   | integer   | not null                       |             
-| `desription       | string    | not null                       |                       
+| `description`     | string    | not null                       |                       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
