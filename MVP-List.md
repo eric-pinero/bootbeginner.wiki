@@ -7,7 +7,7 @@ Bootbeginner, a Kickstarter clone, is a crowdfunding application that allows use
 ### 2. New account creation, login, and guest/demo login (05/28/2019, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (creating or backing projects, liking projects)
 
 ### 3. Projects (05/30/2019, 2 days)
   + Logged in users can create projects, with a description and FAQs
