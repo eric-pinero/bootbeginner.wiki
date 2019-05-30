@@ -28,4 +28,4 @@ Bootbeginner, a Kickstarter clone, is a crowdfunding application that allows use
 ### 7. Production README (06/05/2019, 0.5 days)
 
 ### 8. Likes
-      + Logged in users can like projects
+  + Logged in users can like projects
