@@ -29,3 +29,9 @@ Bootbeginner, a Kickstarter clone, is a crowdfunding application that allows use
 
 ### 8. Likes
   + Logged in users can like projects
+
+### 9. Vanity URL
+  + Users can specify a vanity URL that still routes to their project
+
+### 10. Location selection API
+  + Integrate google city selection API in location selection section of the form.
