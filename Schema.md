@@ -20,9 +20,12 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
+| `subtitle`           | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `category_id`        | integer   | not null, indexed, foreign key |
 | `description`        | varchar   | not null                       |
+| `risks`              | varchar   | not null                       |
+| `url`                | string    | not null                       |
 | `faqs`               | varchar   | not null                       |
 | `length`             | integer   | not null                       |
 | `amount_received`    | integer   | not null                       |
@@ -63,26 +66,19 @@
 + `project_id` references `projects`
 + index on `:project_id`
 
-## `projectcategories`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `category_id`     | integer   | not null, indexed, foreign key |  
-| `project_id`      | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `project_id` references `projects`
-+ index on `:project_id`
-+ index on `:category_id`
-//This is a joins table
-
 ## `rewards`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `project_id`      | integer   | not null, indexed, foreign key |  
-| `minimum_value`   | integer   | not null                       |             
+| `minimum_value`   | integer   | not null                       |
+| `title`           | string    | not null                       |
+| `delivery`        | string    | not null                       |
+| `items`           | string    |                                |
+| `shipping`        | integer   |                                |
+| `quantity`        | integer   |                                |
+| `start_time`      | datetime  |                                |
+| `end_time`        | datetime  |                                |           
 | `description`     | string    | not null                       |                       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
