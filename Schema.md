@@ -23,9 +23,10 @@
 | `subtitle`           | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `category_id`        | integer   | not null, indexed, foreign key |
+| `subcategory_id`        | integer   | not null, indexed, foreign key |
 | `description`        | varchar   | not null                       |
 | `risks`              | varchar   | not null                       |
-| `url`                | string    | not null                       |
+| `url`                | string    |                                |
 | `faqs`               | varchar   | not null                       |
 | `length`             | integer   | not null                       |
 | `amount_received`    | integer   | not null                       |
@@ -37,6 +38,8 @@
 + index on `creator_id`
 + `category_id` references `categories`
 + index on `category_id`
++ `subcategory_id` references `subcategories`
++ index on `subcategory_id`
   
 ## `backers`
 | column name       | data type | details                        |
@@ -58,13 +61,17 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `name`            | string    | not null                       |  
-| `project_id`      | integer   | not null, indexed, foreign key |             
+| `name`            | string    | not null                       |       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `project_id` references `projects`
-+ index on `:project_id`
+## `subcategories`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |  
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 ## `rewards`
 | column name       | data type | details                        |
@@ -73,9 +80,7 @@
 | `project_id`      | integer   | not null, indexed, foreign key |  
 | `minimum_value`   | integer   | not null                       |
 | `title`           | string    | not null                       |
-| `delivery`        | string    | not null                       |
 | `items`           | string    |                                |
-| `shipping`        | integer   |                                |
 | `quantity`        | integer   |                                |
 | `start_time`      | datetime  |                                |
 | `end_time`        | datetime  |                                |           
