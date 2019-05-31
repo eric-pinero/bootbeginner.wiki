@@ -21,7 +21,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
-| `category_ids`       | integer   | not null, indexed, foreign key |
+| `category_id`        | integer   | not null, indexed, foreign key |
 | `description`        | varchar   | not null                       |
 | `faqs`               | varchar   | not null                       |
 | `length`             | integer   | not null                       |
@@ -32,6 +32,8 @@
 
 + `creator_id` references `users`
 + index on `creator_id`
++ `category_id` references `categories`
++ index on `category_id`
   
 ## `backers`
 | column name       | data type | details                        |
